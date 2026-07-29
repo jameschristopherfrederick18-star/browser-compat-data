@@ -1,5 +1,26 @@
 # @mdn/browser-compat-data release notes
 
+## [v8.0.9](https://github.com/mdn/browser-compat-data/releases/tag/v8.0.9)
+
+July 29, 2026
+
+### Removals
+
+- `api.SVGAnimateColorElement` ([#30123](https://github.com/mdn/browser-compat-data/pull/30123))
+
+### Additions
+
+- `webextensions.manifest.sandbox` ([#30031](https://github.com/mdn/browser-compat-data/pull/30031))
+- `webextensions.manifest.sandbox.content_security_policy` ([#30031](https://github.com/mdn/browser-compat-data/pull/30031))
+- `webextensions.manifest.sandbox.pages` ([#30031](https://github.com/mdn/browser-compat-data/pull/30031))
+
+### Statistics
+
+- 4 contributors have changed 6 files with 10 additions and 55 deletions in 4 commits ([`next...v8.0.9`](https://github.com/mdn/browser-compat-data/compare/next...v8.0.9))
+- 20,249 total features
+- 1,259 total contributors
+- 5,711 total stargazers
+
 ## [v8.0.8](https://github.com/mdn/browser-compat-data/releases/tag/v8.0.8)
 
 July 24, 2026
